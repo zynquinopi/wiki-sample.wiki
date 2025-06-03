@@ -1,1 +1,3 @@
-Welcome to the wiki-sample wiki!
+# Hoge
+## Fuga
+### Piyo
